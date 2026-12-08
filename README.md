@@ -31,7 +31,8 @@
 
 
 # 🔁 How I Build Workflows:
-````text
+
+<pre>
 Trigger (Webhook / Schedule / Form)
         ↓
 Data Fetch & Cleanup (APIs, Sheets, DB)
@@ -41,19 +42,4 @@ AI Step (LLM / RAG / Classification / Summary)
 Action (Email, Shopify, CRM, Slack, WhatsApp)
         ↓
 Logging & Error Handling
-```​
-
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rushighetiya&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=rushighetiya&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rushighetiya&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
----
-[![](https://visitcount.itsvg.in/api?id=rushighetiya&icon=0&color=0)](https://visitcount.itsvg.in)
-```
-
-A few notes:
-- **Nested code block:** the workflow diagram uses its own code fence inside the README. If it breaks the formatting when you paste, delete the three backticks around the diagram and keep the arrows as plain text.
-- **Email:** I kept `rushighetiya92@gmail.com` from your original. Change it if you'd rather use a different inbox.
-- **Projects:** a "Featured Projects" section would make this much stronger, such as your cold outreach system, the n8n RAG chatbot, or Shopify automations. I can add one if you give me the names and a one-line description for each.
+</pre>
